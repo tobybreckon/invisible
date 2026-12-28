@@ -22,8 +22,10 @@ upper_green = np.uint8(np.array([255, 255, 255]))
 
 def mouse_callback(event, x, y, flags, param):
 
-    global upper_green
-    global lower_green
+    # (only needed if the right click reset, below, is also uncommented)
+
+    # global upper_green
+    # global lower_green
 
     # records mouse events at postion (x,y) in the image window
 
